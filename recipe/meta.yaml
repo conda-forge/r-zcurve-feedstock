@@ -1,4 +1,4 @@
-{% set version = "2.5.0" %}
+{% set version = "2.6.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/zcurve_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/zcurve/zcurve_{{ version }}.tar.gz
-  sha256: a62b58afb01a01800bdf65e70d2c50ec3ac823204341f6315a7aaba90c7d760e
+  sha256: 54ffa79e5cdd7ad8da0b2b445ad458264d4df2e2e75c844eba5b153b48cb7aab
 
 build:
   number: 0
