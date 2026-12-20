@@ -3,7 +3,7 @@
 
 package:
   name: r-zcurve
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 54ffa79e5cdd7ad8da0b2b445ad458264d4df2e2e75c844eba5b153b48cb7aab
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
